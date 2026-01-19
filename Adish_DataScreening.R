@@ -166,3 +166,5 @@ top10_plot <- ggplot(top10_facilities, aes(
 #to save directly
 ggsave("top10_ice_facilities_pro.png", top10_plot, width = 12, height = 7, dpi = 300)
 
+#file.create("README.md")
+

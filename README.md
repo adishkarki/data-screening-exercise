@@ -21,5 +21,3 @@ This repository is part of a screening exercise submission by Adish Karki to Rel
 
 -   A cleaned dataset used for analysis.
 -   A PNG image displaying the top ten ICE detention facilities by total average population.
-
-"# data-screening-exercise" 
